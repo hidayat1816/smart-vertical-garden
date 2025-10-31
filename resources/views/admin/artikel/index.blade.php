@@ -32,13 +32,13 @@
                                 <td class="d-flex justify-contect-center gap-1">
                                     <a href="{{ url('admin/artikel/show', $artikel['id']) }}"
                                         class= "btn btn-sm btn-info"> <i class ="ti ti-eye"></i>
-                                        <a href="{{ url('admin.artikel.edit', $artikel['id']) }}"
+                                        <a href="{{ url('admin/artikel/edit', $artikel['id']) }}"
                                             class="btn btn-sm btn-warning"><i class="ti ti-edit"></i>
                                         </a>
-                                        <form action="{{ url('admin.artikel.destroy', $artikel['id']) }}"
-                                            method="POST" class="d-inline">
+                                        <form action="{{ url('admin/artikel/destroy', $artikel['id']) }}" method="POST" class="d-inline">
                                             @csrf
                                             @method('DELETE')
+
                                             <button class="btn btn-sm btn-danger"
                                                 onclick="return confirm('Yakin hapus artikel ini?')">
                                                 <i class="ti ti-trash"></i>

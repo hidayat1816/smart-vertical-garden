@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Admin\ArtikelController;
+use App\Http\Controllers\Admin\KategoriController;
 use App\Http\Controllers\Admin\DashboardController;
 
 /*
@@ -28,8 +29,17 @@ Route::prefix('artikel')->group(function () {
     Route::get('/show/{id}', [ArtikelController::class, 'show']);
 });
 
-// Kategori
-Route::get('/kategori', fn() => view('admin.kategori.index'))->name('admin.kategori');
+// Kategori CRUD
+Route::prefix('kategori')->group(function () {
+    Route::get('/', [KategoriController::class, 'index'])->name('admin.kategori.index');
+    Route::get('/create', [KategoriController::class, 'create'])->name('admin.kategori.create');
+    Route::post('/', [KategoriController::class, 'store'])->name('admin.kategori.store');
+    Route::get('/edit/{id}', [KategoriController::class, 'edit'])->name('admin.kategori.edit');
+    Route::put('/{id}', [KategoriController::class, 'update'])->name('admin.kategori.update');
+    Route::delete('/delete/{id}', [KategoriController::class, 'destroy'])->name('admin.kategori.destroy');
+    Route::get('/show/{id}', [KategoriController::class, 'show']);
+});
+
 
 // Halaman
 Route::get('/halaman', fn() => view('admin.halaman.index'))->name('admin.halaman');
