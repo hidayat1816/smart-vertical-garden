@@ -58,8 +58,8 @@ class ArtikelController extends Controller
         $artikel = Artikel::findOrFail($id);
 
         $request->validate([
-            'nama_artikel' => 'nullable|string',
-            'deskripsi' => 'nullable|string',
+            'nama_artikel' => 'required|string',
+            'deskripsi' => 'required|string',
             'dokumentai' => 'nullable|nimes:jpg,png,jpeg,webp,gif|max:2048',
         ]);
 
@@ -88,6 +88,6 @@ class ArtikelController extends Controller
 
         $artikel->delete();
 
-        return redirect()->back()->with('success', 'Artikel berhasil dihapus');// Logika hapus data nanti di sini
+        return redirect()->back()->with('success', 'Artikel berhasil dihapus');
     }
 }

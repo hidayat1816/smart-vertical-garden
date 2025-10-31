@@ -29,12 +29,4 @@ class Admin extends Authenticatable
 
         return null;
     }
-
-    public static function boot()
-    {
-        parent::boot();
-        static::creating(function ($model) {
-            $model->id = (string) Str::uuid();
-        });
-    }
 }

@@ -39,7 +39,7 @@ class AuthController extends Controller
         $user = new Admin;
         $user->id = 1;
         $user->nama = "Hidayatul Hasanah";
-        $user->email = "hidahasanah@gmail.com";
+        $user->email = "hida@gmail.com";
         $user->password = bcrypt("hida1234");
         $user->foto_profil = "hida";
         $user->save();

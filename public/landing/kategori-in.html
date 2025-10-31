@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Vertical Garden</title>
+    <link href="assets/img/logo.png" rel="icon" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="assets/style/kategori-in.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="nav-left">
+        <img src="assets/img/logo.png" alt="Logo" class="logo" />
+        <h1>Smart Vertical Garden <span class="badge">Blog</span></h1>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="home.html">Beranda</a></li>
+        <li><a href="kategori.html">Kategori</a></li>
+        <li><a href="artikel.html">Artikel</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <div class="search-box">
+          <i class="fa fa-search"></i>
+          <input type="text" placeholder="Search plant guides..." />
+        </div>
+      </div>
+    </nav>
+    <!-- Layout -->
+    <div class="layout">
+      <aside class="sidebar">
+        <h3>Kategori</h3>
+        <div class="menu">  
+          <div class="menu-item" data-cat="indoor">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-house h-6 w-6"
+            >
+              <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+              <path
+                d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+              ></path>
+            </svg>
+            <span>Tanaman Dalam Ruangan</span>
+          </div>
+          <div class="menu-item" data-cat="outdoor">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-tree-pine h-6 w-6"
+            >
+              <path
+                d="m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7H17Z"
+              ></path>
+              <path d="M12 22v-3"></path>
+            </svg>
+            <span>Tanaman Luar Ruangan</span>
+          </div>
+          <div class="menu-item" data-cat="science">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-microscope h-4 w-4 text-white"
+            >
+              <path d="M6 18h8"></path>
+              <path d="M3 22h18"></path>
+              <path d="M14 22a7 7 0 1 0 0-14h-1"></path>
+              <path d="M9 14h2"></path>
+              <path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"></path>
+              <path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"></path>
+            </svg>
+            <span>Ilmu Tanaman</span>
+          </div>
+          <div class="menu-item" data-cat="data">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-sprout h-6 w-6"
+            >
+              <path d="M7 20h10"></path>
+              <path d="M10 20c5.5-2.5.8-6.4 3-10"></path>
+              <path
+                d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"
+              ></path>
+              <path
+                d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"
+              ></path>
+            </svg>
+            <span>Jenis-Jenis Tanaman</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main" style="margin-top: 50px">
+        <div class="main-header">
+          <h1 id="category-title">Tanaman Dalam Ruangan</h1>
+        </div>
+        <p class="subtitle">Jelajahi semua kategori tanaman di satu tempat</p>
+        <div id="articles">Teman yang sempurna untuk rumah dan kantor Anda</div>
+      </main>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-bottom">
+        <p>© 2025 Smart Vertical Garden. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      const data = {
+  indoor: [
+    {
+      title: "Panduan Lengkap Perawatan Monstera Deliciosa",
+      desc: "Semua yang perlu kamu ketahui tentang cara menanam dan merawat tanaman Monstera (daun keju Swiss) yang populer untuk dalam ruangan.",
+      tags: ["Monstera", "Tanaman Indoor", "Cahaya Rendah"],
+      author: "Sarah Hijau",
+      read: "8 menit baca",
+      views: "2,4 ribu kali dilihat",
+      date: "2 hari yang lalu",
+    },
+    {
+      title: "5 Tanaman Indoor yang Efektif Memurnikan Udara",
+      desc: "Tanaman seperti lidah mertua dan peace lily mampu menyaring racun di udara ruanganmu.",
+      tags: ["Pemurni Udara", "Lidah Mertua", "Peace Lily"],
+      author: "Ava Leaf",
+      read: "6 menit baca",
+      views: "3,2 ribu kali dilihat",
+      date: "5 hari yang lalu",
+    },
+    {
+      title: "Cara Menyiram Tanaman Hias Indoor dengan Benar",
+      desc: "Kebanyakan orang menyiram tanaman terlalu sering. Yuk, pelajari teknik penyiraman yang tepat.",
+      tags: ["Tips Menyiram", "Tanaman Dalam Ruangan", "Kelembapan"],
+      author: "Rina Daun",
+      read: "5 menit baca",
+      views: "1,9 ribu kali dilihat",
+      date: "6 hari yang lalu",
+    },
+    {
+      title: "Panduan Pencahayaan untuk Tanaman Indoor",
+      desc: "Ketahui seberapa banyak cahaya alami yang dibutuhkan oleh tiap jenis tanaman dalam ruangan.",
+      tags: ["Cahaya Matahari", "Tanaman Hias", "Interior"],
+      author: "Laras Anggrek",
+      read: "7 menit baca",
+      views: "2,7 ribu kali dilihat",
+      date: "1 minggu yang lalu",
+    },
+  ],
+
+  outdoor: [
+    {
+      title: "Menciptakan Taman Belakang yang Asri dan Indah",
+      desc: "Tips dan trik untuk mendesain serta merawat taman luar ruangan yang menawan.",
+      tags: ["Tata Taman", "Sinar Matahari", "Tanaman Tahunan"],
+      author: "John Akar",
+      read: "7 menit baca",
+      views: "2,2 ribu kali dilihat",
+      date: "3 hari yang lalu",
+    },
+    {
+      title: "Tanaman Peneduh untuk Halaman Rumah Tropis",
+      desc: "Daftar tanaman yang cocok untuk memberikan keteduhan alami di halaman rumah.",
+      tags: ["Pohon Peneduh", "Lanskap", "Ketapang Kencana"],
+      author: "Bima Flora",
+      read: "6 menit baca",
+      views: "3,5 ribu kali dilihat",
+      date: "5 hari yang lalu",
+    },
+    {
+      title: "Menanam Bunga Tahunan di Musim Panas",
+      desc: "Panduan memilih bunga tahan panas seperti bougenville dan zinnia agar tetap mekar di bawah sinar matahari terik.",
+      tags: ["Bunga Outdoor", "Musim Panas", "Perawatan Taman"],
+      author: "Nadia Bloom",
+      read: "5 menit baca",
+      views: "2,8 ribu kali dilihat",
+      date: "1 minggu yang lalu",
+    },
+    {
+      title: "Cara Merawat Rumput Hias agar Tetap Hijau",
+      desc: "Rumput hias memerlukan perawatan rutin. Simak tips agar halamanmu tetap segar sepanjang tahun.",
+      tags: ["Rumput Jepang", "Penyiraman", "Pemangkasan"],
+      author: "Rafi Garden",
+      read: "6 menit baca",
+      views: "1,6 ribu kali dilihat",
+      date: "2 minggu yang lalu",
+    },
+  ],
+
+  science: [
+    {
+      title: "Memahami Proses Fotosintesis",
+      desc: "Pelajari proses menarik yang menjadi sumber kehidupan bagi semua tanaman di Bumi.",
+      tags: ["Biologi", "Reaksi Cahaya", "Klorofil"],
+      author: "Dr. Ivy Mekar",
+      read: "9 menit baca",
+      views: "4,8 ribu kali dilihat",
+      date: "1 minggu yang lalu",
+    },
+    {
+      title: "Siklus Hidup Tanaman dari Benih hingga Berbunga",
+      desc: "Telusuri tahapan pertumbuhan tanaman dan bagaimana faktor eksternal memengaruhi perkembangannya.",
+      tags: ["Pertumbuhan", "Benih", "Fotosintesis"],
+      author: "Dr. Bunga Alam",
+      read: "8 menit baca",
+      views: "3,7 ribu kali dilihat",
+      date: "9 hari yang lalu",
+    },
+    {
+      title: "Tanaman Cerdas: Teknologi Sensor di Dunia Botani",
+      desc: "Bagaimana teknologi modern membantu kita memahami kebutuhan tanaman secara real-time.",
+      tags: ["Teknologi Pertanian", "Sensor Tanaman", "Data Lingkungan"],
+      author: "Prof. Leafy Tech",
+      read: "10 menit baca",
+      views: "5,1 ribu kali dilihat",
+      date: "1 minggu yang lalu",
+    },
+    {
+      title: "Klorofil dan Rahasia Warna Hijau Daun",
+      desc: "Mengapa daun berwarna hijau? Temukan sains di balik pigmen tanaman ini.",
+      tags: ["Klorofil", "Pigmen", "Fotosintesis"],
+      author: "Dr. Vira Hijau",
+      read: "6 menit baca",
+      views: "2,9 ribu kali dilihat",
+      date: "2 minggu yang lalu",
+    },
+  ],
+        data: [
+          {
+            name: "Lettuce (Selada)",
+            desc: "Tanaman daun hijau yang cepat tumbuh dan sangat cocok untuk sistem hidroponik vertikal.",
+            water: "Tinggi",
+            light: "Sedang (12–14 jam/hari)",
+            temp: "18–24°C",
+            system: "Hydroponic, Smart Vertical, Indoor",
+            harvest: "30–45 hari",
+            benefit:
+              "Kaya vitamin A dan K, segar untuk salad, pertumbuhan cepat.",
+          },
+          {
+            name: "Pakcoy (Bok Choy)",
+            desc: "Sayuran daun hijau dengan pertumbuhan cepat dan ideal untuk sistem air sirkulasi vertikal.",
+            water: "Tinggi",
+            light: "Sedang–Tinggi",
+            temp: "20–28°C",
+            system: "Hydroponic, Smart Vertical",
+            harvest: "25–35 hari",
+            benefit: "Tinggi kalsium dan vitamin C, mudah dipanen.",
+          },
+          {
+            name: "Kale",
+            desc: "Sayuran superfood dengan nutrisi tinggi dan tahan berbagai kondisi cuaca.",
+            water: "Sedang",
+            light: "Tinggi (14–16 jam/hari)",
+            temp: "15–25°C",
+            system: "Hydroponic, Smart Vertical, Outdoor",
+            harvest: "45–60 hari",
+            benefit: "Sumber antioksidan, serat, vitamin A, C, dan K.",
+          },
+          {
+            name: "Basil (Kemangi)",
+            desc: "Tanaman herbal aromatik yang sangat cocok untuk sistem vertikal indoor.",
+            water: "Sedang",
+            light: "Tinggi (14 jam/hari)",
+            temp: "20–28°C",
+            system: "Hydroponic, Smart Vertical, Indoor",
+            harvest: "30–40 hari",
+            benefit: "Aromatik, digunakan untuk masakan dan obat herbal alami.",
+          },
+          {
+            name: "Mint (Daun Mint)",
+            desc: "Tanaman aromatik dengan pertumbuhan cepat dan menyegarkan, cocok di lingkungan lembap.",
+            water: "Tinggi",
+            light: "Sedang",
+            temp: "18–24°C",
+            system: "Hydroponic, Smart Vertical, Indoor",
+            harvest: "40–50 hari",
+            benefit:
+              "Digunakan dalam minuman, pengharum alami, dan anti-bakteri.",
+          },
+          {
+            name: "Spinach (Bayam)",
+            desc: "Sayuran daun bergizi tinggi yang cepat panen dan cocok untuk sistem vertikal air.",
+            water: "Tinggi",
+            light: "Sedang",
+            temp: "18–26°C",
+            system: "Hydroponic, Smart Vertical, Indoor",
+            harvest: "30–40 hari",
+            benefit:
+              "Kaya zat besi dan vitamin, baik untuk kesehatan mata dan darah.",
+          },
+          {
+            name: "Strawberry",
+            desc: "Tanaman buah populer yang bisa tumbuh subur dalam sistem vertikal dengan kontrol air dan cahaya.",
+            water: "Sedang–Tinggi",
+            light: "Tinggi",
+            temp: "18–24°C",
+            system: "Smart Vertical, Hydroponic, Outdoor",
+            harvest: "60–90 hari",
+            benefit: "Menghasilkan buah manis, kaya antioksidan dan vitamin C.",
+          },
+          {
+            name: "Celery (Seledri)",
+            desc: "Tanaman yang mudah tumbuh dengan batang panjang dan segar, cocok untuk hidroponik.",
+            water: "Tinggi",
+            light: "Sedang",
+            temp: "18–25°C",
+            system: "Hydroponic, Smart Vertical",
+            harvest: "60–75 hari",
+            benefit:
+              "Baik untuk tekanan darah, kaya serat, dan anti-inflamasi.",
+          },
+          {
+            name: "Parsley (Peterseli)",
+            desc: "Tanaman rempah populer yang tumbuh baik dalam sistem air sirkulasi.",
+            water: "Sedang",
+            light: "Sedang–Tinggi",
+            temp: "20–26°C",
+            system: "Hydroponic, Smart Vertical, Indoor",
+            harvest: "40–60 hari",
+            benefit: "Digunakan sebagai garnish dan kaya vitamin K dan C.",
+          },
+          {
+            name: "Coriander (Ketumbar)",
+            desc: "Tanaman rempah dengan daun dan biji yang bermanfaat, mudah ditanam secara vertikal.",
+            water: "Sedang",
+            light: "Sedang",
+            temp: "18–25°C",
+            system: "Smart Vertical, Hydroponic, Indoor",
+            harvest: "35–50 hari",
+            benefit: "Digunakan dalam masakan dan pengobatan alami.",
+          },
+          {
+            name: "Chili (Cabai Rawit)",
+            desc: "Tanaman buah kecil dengan rasa pedas kuat yang bisa tumbuh vertikal dengan kontrol suhu.",
+            water: "Sedang",
+            light: "Tinggi (14–16 jam/hari)",
+            temp: "22–30°C",
+            system: "Smart Vertical, Indoor, Outdoor",
+            harvest: "60–90 hari",
+            benefit: "Mengandung capsaicin, meningkatkan metabolisme tubuh.",
+          },
+        ],
+      };
+
+      const articlesEl = document.getElementById("articles");
+      const menuItems = document.querySelectorAll(".menu-item");
+      const catTitle = document.getElementById("category-title");
+      const subtitle = document.querySelector(".subtitle");
+
+      function renderArticles(cat) {
+        if (cat === "data") {
+          // Plant Data Only
+          articlesEl.innerHTML = `
+                      <div class="plant-grid">
+                        ${data.data
+                          .map(
+                            (p) => `
+                          <div class="plant-card">
+                            <div class="plant-info">
+                              <h4>${p.name}</h4>
+                              <p>${p.desc}</p>
+                              <p>💧 <b>Water:</b> ${p.water}</p>
+                              <p>☀️ <b>Light:</b> ${p.light}</p>
+                              <p>🌡️ <b>Temp:</b> ${p.temp}</p>
+                              <p>⚙️ <b>System:</b> ${p.system}</p>
+                              <p>⏱️ <b>Harvest:</b> ${p.harvest}</p>
+                              <p>🌱 <b>Benefit:</b> ${p.benefit}</p>
+                              <span class="plant-tag">Smart Vertical Compatible</span>
+                            </div>
+                          </div>
+                        `
+                          )
+                          .join("")}
+                      </div>`;
+          document.querySelector(".load-more").style.display = "none";
+        } else if (cat === "all") {
+          // Gabungan semua kategori
+          let allArticles = [...data.indoor, ...data.outdoor, ...data.science];
+          let articleHTML = allArticles
+            .map(
+              (a) => `
+                      <div class="article">
+                        <h3>${a.title}</h3>
+                        <p class="desc">${a.desc}</p>
+                        <div class="tags">
+                          ${a.tags
+                            .map((t) => `<span class="tag">${t}</span>`)
+                            .join("")}
+                        </div>
+                        <div class="meta">
+                          <span>👤 ${a.author} • ⏱️ ${a.read} • 👁️ ${
+                a.views
+              }</span>
+                          <span>${a.date}</span>
+                        </div>
+                      </div>
+                    `
+            )
+            .join("");
+
+          let plantHTML = `
+                      <div class="plant-grid">
+                        ${data.data
+                          .map(
+                            (p) => `
+                          <div class="plant-card">
+                            <img src="${p.img}" alt="${p.name}">
+                            <div class="plant-info">
+                              <h4>${p.name}</h4>
+                              <p>${p.desc}</p>
+                              <p>💧 <b>Water:</b> ${p.water}</p>
+                              <p>☀️ <b>Light:</b> ${p.light}</p>
+                              <p>🌡️ <b>Temp:</b> ${p.temp}</p>
+                              <p>⚙️ <b>System:</b> ${p.system}</p>
+                              <p>⏱️ <b>Harvest:</b> ${p.harvest}</p>
+                              <p>🌱 <b>Benefit:</b> ${p.benefit}</p>
+                              <span class="plant-tag">Smart Vertical Compatible</span>
+                            </div>
+                          </div>
+                        `
+                          )
+                          .join("")}
+                      </div>
+                    `;
+
+          articlesEl.innerHTML = articleHTML + plantHTML;
+          document.querySelector(".load-more").style.display = "none";
+        } else {
+          // Artikel kategori biasa
+          articlesEl.innerHTML = data[cat]
+            .map(
+              (a) => `
+                      <div class="article">
+                        <h3>${a.title}</h3>
+                        <p class="desc">${a.desc}</p>
+                        <div class="tags">
+                          ${a.tags
+                            .map((t) => `<span class="tag">${t}</span>`)
+                            .join("")}
+                        </div>
+                        <div class="meta">
+                          <span>👤 ${a.author} • ⏱️ ${a.read} • 👁️ ${
+                a.views
+              }</span>
+                          <span>${a.date}</span>
+                        </div>
+                      </div>
+                    `
+            )
+            .join("");
+          document.querySelector(".load-more").style.display = "block";
+        }
+      }
+
+      // Menu interaksi
+      menuItems.forEach((item) => {
+        item.addEventListener("click", () => {
+          menuItems.forEach((i) => i.classList.remove("active"));
+          item.classList.add("active");
+          const cat = item.dataset.cat;
+          catTitle.textContent = item.querySelector("span").textContent;
+          subtitle.textContent =
+            cat === "data"
+              ? "Daftar tanaman yang kompatibel dengan sistem Smart Vertical Garden"
+              : cat === "science"
+              ? "Pelajari biologi menarik di balik tanaman"
+              : cat === "outdoor"
+              ? "Bawalah alam ke halaman belakang dan ruang terbuka Anda"
+              : cat === "indoor"
+              ? "Teman yang sempurna untuk rumah dan kantor Anda"
+              : "Jelajahi semua informasi dan panduan tanaman di satu tempat";
+          renderArticles(cat);
+        });
+      });
+
+      // Default tampilan
+      renderArticles("indoor");
+    </script>
+  </body>
+</html>

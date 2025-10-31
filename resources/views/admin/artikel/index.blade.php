@@ -35,7 +35,7 @@
                                         <a href="{{ url('admin/artikel/edit', $artikel['id']) }}"
                                             class="btn btn-sm btn-warning"><i class="ti ti-edit"></i>
                                         </a>
-                                        <form action="{{ url('admin/artikel/destroy', $artikel['id']) }}" method="POST" class="d-inline">
+                                        <form action="{{ url('admin/artikel/delete', $artikel['id']) }}" method="POST" class="d-inline">
                                             @csrf
                                             @method('DELETE')
 

@@ -23,7 +23,7 @@
                         </div>
                         <div class="mb-3">
                             <label for="deskripsi" class="form-label">Deskripsi Artikel</label>
-                            <textarea name="deskripsi" id="deskripsi" cols="30" rows="10" class="form-control"> {{ request('deskripsi') }} </textarea>
+                            <textarea name="deskripsi" id="deskripsi" cols="30" rows="10" class="form-control"> {{ $artikel->deskripsi }} </textarea>
                         </div>
                         <div class="mb-3">
                             <label for="dokumentasi" class="form-label">Dokumentasi Artikel</label>
